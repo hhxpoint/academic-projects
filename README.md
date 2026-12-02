@@ -137,3 +137,12 @@ MIT License，详见 [LICENSE](LICENSE)。
 - 原始 Cop2000 商业仿真器、PDF 未纳入仓库；
 - 报告中的姓名/学号已移除；
 - 每个子目录均有独立 README。
+
+<!-- project-chart:start -->
+
+## Project Composition
+
+<a href="assets/project-composition.svg"><img src="assets/project-composition.svg" alt="File type composition of hhxpoint/academic-projects" width="100%"></a>
+
+<sub>184 files by type · snapshot 2026-12-02</sub>
+<!-- project-chart:end -->
